@@ -12,7 +12,7 @@ Use Commit message with scope, for example:
 feat(data): Add raw data (for DVC)
 ```
 
-Use actions:
+Use types:
 
 - fix
 - feat
