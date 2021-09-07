@@ -21,10 +21,15 @@ Use actions:
 
 Use scopes:
 
+- readme
 - data
 - analytics
 - project
 - cicd
+- prepare
+- featurization
+- train
+- evaluate
 
 More details - see [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/)
 
